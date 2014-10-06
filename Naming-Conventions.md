@@ -1,41 +1,47 @@
 # Characters
 When in doubt, stick to a-z, A-Z and numbers. To be safe on multiple operating systems, avoid these characters:
 
-Asterisk *
-Pipe |
-Brackets < >[ ]
-Question mark ?
-Equal sign = 
-Plus sign + 
-Percent sign %
-Quotes " 
-Slashes \ /
-Comma, Period, Colon, Semicolon , . : ;
+* Asterisk *
 
-(Currently, we have a lot of + signs in our depot without incident, but it's still worth avoiding.)
+* Pipe |
 
-Also, there is one period that is required, between the file name and the extension.  eg "perfect.maxpat"
+* Brackets < >[ ]
 
+* Question mark ?
+
+* Equal sign = 
+
+* Plus sign + 
+
+* Percent sign %
+
+* Quotes " 
+
+* Slashes \ /
+
+* Comma, Period, Colon, Semicolon , . : ;
+
+
+(Currently, we have a few `+` signs in our depot without incident, but it's still worth avoiding.)
 
 # Filename suffixes
 
 Every filename must end with a valid suffix to ensure cross-platform compatibility.
 
-- Max 5 patches:  .maxpat
-- Max 4 patches:  .pat, or .mxt for patches in text format, or .mxb for patches in binary format
-- Collections: .txt (If you say "coll foo", Max will load the file "foo.txt" in your search path.)
-- Tables: .mxb (If you say "table foo.mxb, Max will load the file "foo.txt" in your search path.) <-- this needs Max 5 verification
-- Help patches (max 5): .maxhelp (so that Max's help system will find them)
-- Help patches: .help.pat
-- Sound files: .aif, .aiff, .wav, .snd, .mp3, etc.
-- SDIF files: .sdif
-- Java source code: .java
-- Javascript source code: .js
-- MIDI files: .mid
-- PDF files: .pdf
-- Text files: .txt
-- XML files: .xml
-- Image files: .gif, .jpg, .png, etc.
+* **Max 5/6/7 patches:**  _.maxpat_
+* **Max 4 patches:**  _.pat_, or _.mxt_ for patches in text format, or _.mxb_ for patches in binary format
+* **Collections:** _.txt_ (If you say `coll foo.txt`, Max will load the file _foo.txt_ in your search path.)
+* **Tables:** _.txt_ (If you say `table foo.txt`, Max will load the file _foo.txt_ in your search path.)
+* **Help patches:** _.maxhelp_ (so that Max's help system will find them)
+* **Sound files:** _.aif, _.aiff_, _.wav_, _.snd_, _.mp3_, etc.
+* **SDIF files:** _.sdif_
+* **Java source code:** _.java_
+* **Javascript source code:** _.js_
+* **MIDI files:** _.mid_
+* **PDF files:** _.pdf_
+* **Text files:** _.txt_
+* **XML files:** _.xml_
+* **Image files:** _.gif_, _.jpg_, _.png_, etc.
 
 # All filenames must be unique
 
