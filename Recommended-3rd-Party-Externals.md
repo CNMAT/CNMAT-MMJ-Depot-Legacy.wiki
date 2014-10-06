@@ -4,7 +4,7 @@
 + <a href="http://web.media.mit.edu/~tristan/maxmsp.html">Jehan Objects (analyzer~, loudness~, pitch~ etc..)</a>
 + <a href="http://vud.org/max/">Puckette Objects (fiddle, bonk, centroid, paf)</a>
 + <a href="http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/">Pulkki's VBAP (vector panning tools)</a>
-+ <a href="http://www.naotokui.com/Downloads.html">slice~</a>
++ <a href="">slice~ - awaiting link...</a>
 + <a href="http://www.jmcouturier.com/download.html">Wacom Object</a>
 
 
