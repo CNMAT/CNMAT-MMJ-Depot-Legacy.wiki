@@ -6,7 +6,7 @@
 + <a href="http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/">Pulkki's VBAP (vector panning tools)</a>
 + <a href="">slice~ - awaiting link...</a>
 + <a href="http://www.jmc.blueyeti.fr/downloads/wacom.sit">Wacom Object (JMC)</a>
-+ <a href="http://metason.cnrs-mrs.fr/Resultats/MaxMSP/">Wacom Object (metason)</a>
++ <a href="http://metason.cnrs-mrs.fr/Resultats/MaxMSP/">Wacom Object (S2M)</a>
 
 **Also recommended, but not required, are:**
 
