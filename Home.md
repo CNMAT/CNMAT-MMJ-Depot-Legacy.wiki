@@ -1,1 +1,3 @@
-Welcome to the CNMAT-MMJ-Depot wiki!
+Home is where the patch is.
+
+Please look around.
