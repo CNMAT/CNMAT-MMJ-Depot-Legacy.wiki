@@ -5,9 +5,8 @@
 + <a href="http://vud.org/max/">Puckette Objects (fiddle, bonk, centroid, paf)</a>
 + <a href="http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/">Pulkki's VBAP (vector panning tools)</a>
 + <a href="">slice~ - awaiting link...</a>
-+ <a href="http://www.jmcouturier.com/download.html">Wacom Object</a>
-
-
++ <a href="http://www.jmc.blueyeti.fr/downloads/wacom.sit">Wacom Object (JMC)</a>
++ <a href="http://metason.cnrs-mrs.fr/Resultats/MaxMSP/">Wacom Object (metason)</a>
 
 **Also recommended, but not required, are:**
 
