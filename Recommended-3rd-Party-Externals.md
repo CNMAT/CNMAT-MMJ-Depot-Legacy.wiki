@@ -15,8 +15,7 @@
 + <a href="http://www.music.columbia.edu/PeRColate/">PeRColate Collection</a>
 + <a href="http://www.jasch.ch/dl/">Jasch Objects</a>  
 + <a href="http://www.essl.at/works/rtc.html">Karlheinz Essl's Real Time Composition Library (RTC-lib)</a>
-+ <a href="http://www.sarc.qub.ac.uk/~elyon/LyonSoftware/MaxMSP/
-">Eric Lyon's Potpourri and FFTease</a>
++ <a href="http://disis.music.vt.edu/eric/LyonSoftware/MaxMSP/">Eric Lyon's Potpourri and FFTease</a>
 + <a href="http://nat.imeem.com/blogs/areO4MEW">Nathanaël Lécaudé's Max Toolbox</a>
 + <a href="http://rtcmix.org/">rtcmix</a>
 
