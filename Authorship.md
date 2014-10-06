@@ -1,6 +1,4 @@
-## 
-
-Every patch or [cnmat:node/272|textual source code file] should contain a comment listing the names of the authors and the year(s) it was written.  
+Every patch or textual source code file should contain a comment listing the names of the authors and the year(s) it was written.  
 
 Software developed by CNMAT students, faculty, and staff almost always belongs to the University.
 
