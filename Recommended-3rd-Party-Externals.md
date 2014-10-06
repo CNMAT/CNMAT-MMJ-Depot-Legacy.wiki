@@ -11,7 +11,7 @@
 **Also recommended, but not required, are:**
 
 + <a href="http://cycling74.com/toolbox/bernstein-shell/">shell (Mac only)</a>
-+ <a href="http://www.e--j.com/">Emmanual Jordan's Ejies</a>
++ <a href="http://www.e--j.com/index.php/download-ejies/">Emmanual Jordan's Ejies</a>
 + <a href="http://www.music.columbia.edu/PeRColate/">PeRColate Collection</a>
 + <a href="http://www.jasch.ch/dl/">Jasch Objects</a>  
 + <a href="http://www.essl.at/works/rtc.html">Karlheinz Essl's Real Time Composition Library (RTC-lib)</a>
