@@ -53,6 +53,6 @@ Whenever possible (**always**) avoid name conflicts with other third-party exter
 
 # All filenames should be descriptive
 
-Patches names should say what the patch does clearly and succinctly.  It's a bit of an art to find the "sweet spot" between completely descriptive byt annoyingly long and hard to type patch names versus terse and noninformative patch names.
+Patches names should say what the patch does clearly and succinctly.  It's a bit of an art to find the "sweet spot" between completely descriptive but annoyingly long and hard to type patch names versus terse and noninformative patch names.
 
 The name of a patch should say what the patch does, not what context the author of the patch originally intended it to be used in.  E.g., a GUI wrapper around lookup~ should not be called "phasor-groove~" just because it was written to sit between a phasor~ object and a groove~ object.
