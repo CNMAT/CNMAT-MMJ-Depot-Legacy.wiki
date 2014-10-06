@@ -8,4 +8,4 @@ There is an even more open license that grants "Permission to use, copy, modify,
 
 In the event that we don't have permission to assert a UC copyright, such as with Public Domain Software, the disclaimer should still be included.
 
-License and disclaimer patches can be found in /MMJ-Depot/baseline/support/
+License and disclaimer patches can be found [here](https://github.com/CNMAT/CNMAT-MMJ-Depot/blob/master/patchers/depot_support/banner.maxhelp) and [here](https://github.com/CNMAT/CNMAT-MMJ-Depot/blob/master/patchers/depot_support/badge.maxhelp).
