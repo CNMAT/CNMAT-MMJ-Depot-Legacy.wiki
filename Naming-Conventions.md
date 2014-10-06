@@ -45,11 +45,11 @@ Every filename must end with a valid suffix to ensure cross-platform compatibili
 
 # All filenames must be unique
 
-It must be possible to have "everything from CNMAT" (the MMJ Depot, all CNMAT's externals, our [cnmat:node/2941|recommended third-party externals], etc.) in one's search path with no name conflicts.
+It must be possible to have "everything from CNMAT" (the MMJ Depot, all CNMAT's externals, our [recommended third-party externals](https://github.com/CNMAT/CNMAT-MMJ-Depot/wiki/Recommended-3rd-Party-Externals), etc.) in one's search path with no name conflicts.
 
-Whenever possible avoid name conflicts with other third-party externals, patches, packages, etc.
+Whenever possible (**always**) avoid name conflicts with other third-party externals, patches, packages, etc.
 
-CNMAT does not have a filename prefix for all the patches in the MMJ Depot.  (E.g., our envelope follower is called "envelope-follower~", not "cnmat.envelope-follower~".)
+* _Note: CNMAT does not have a filename prefix for all the patches in the MMJ Depot.  (E.g., our envelope follower is called "envelope-follower~", not "cnmat.envelope-follower~".)_
 
 # All filenames should be descriptive
 
