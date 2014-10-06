@@ -10,7 +10,7 @@
 
 **Also recommended, but not required, are:**
 
-+ <a href="http://www.cycling74.com/twiki/bin/view/Share/JeremyBernstein">shell (Mac only)</a>
++ <a href="http://cycling74.com/toolbox/bernstein-shell/">shell (Mac only)</a>
 + <a href="http://www.e--j.com/">Emmanual Jordan's Ejies</a>
 + <a href="http://www.music.columbia.edu/PeRColate/">PeRColate Collection</a>
 + <a href="http://www.jasch.ch/dl/">Jasch Objects</a>  
