@@ -3,7 +3,7 @@
 + <a href="http://arts.ucsc.edu/ems/music/research/Lobjects.readme.html">Peter Elsea LObjects</a>
 + <a href="http://web.media.mit.edu/~tristan/maxmsp.html">Jehan Objects (analyzer~, loudness~, pitch~ etc..)</a>
 + <a href="http://vud.org/max/">Puckette Objects (fiddle, bonk, centroid, paf)</a>
-+ <a href="http://www.acoustics.hut.fi/software/vbap/">Pulkki's VBAP (vector panning tools)</a>
++ <a href="http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/">Pulkki's VBAP (vector panning tools)</a>
 + <a href="http://www.akustische-kunst.org/maxmsp/">freeverb~, gigaverb~, monoverb~</a>
 + <a href="http://www.naotokui.com/Downloads.html">slice~</a>
 + <a href="http://www.jmcouturier.com/download.html">Wacom Object</a>
