@@ -33,7 +33,7 @@ Every filename must end with a valid suffix to ensure cross-platform compatibili
 * **Collections:** _.txt_ (If you say `coll foo.txt`, Max will load the file _foo.txt_ in your search path.)
 * **Tables:** _.txt_ (If you say `table foo.txt`, Max will load the file _foo.txt_ in your search path.)
 * **Help patches:** _.maxhelp_ (so that Max's help system will find them)
-* **Sound files:** _.aif, _.aiff_, _.wav_, _.snd_, _.mp3_, etc.
+* **Sound files:** _.aif, .aiff, .wav, .snd, .mp3_, etc.
 * **SDIF files:** _.sdif_
 * **Java source code:** _.java_
 * **Javascript source code:** _.js_
@@ -53,6 +53,6 @@ Whenever possible (**always**) avoid name conflicts with other third-party exter
 
 # All filenames should be descriptive
 
-Patches names should say what the patch does clearly and succinctly.  It's a bit of an art to find the "sweet spot" between completely descriptive but annoyingly long and hard to type patch names versus terse and noninformative patch names.
+Patches names should say what the patch does clearly and succinctly.  It's a bit of an art to find the "sweet spot" between completely descriptive byt annoyingly long and hard to type patch names versus terse and noninformative patch names.
 
 The name of a patch should say what the patch does, not what context the author of the patch originally intended it to be used in.  E.g., a GUI wrapper around lookup~ should not be called "phasor-groove~" just because it was written to sit between a phasor~ object and a groove~ object.
