@@ -8,6 +8,7 @@ Wacom Object 1 | Jean Michel Coutourier | [wacom pen access](http://www.jmc.blue
 Wacom Object 2 | S2M team | [wacom pen access](http://metason.cnrs-mrs.fr/Resultats/MaxMSP/)
 –|–|–|
 **Recommended:** | |
+Type / Name | Author | Use / Link
 shell | Jeremy Bernstein | [shell access](http://cycling74.com/toolbox/bernstein-shell/)
 Ejies | Emmanuel Jordan | [various useful tools for Max, ala IRCAM](http://www.e--j.com/index.php/download-ejies/)
 PeRColate | Brad Garton | [generative MSP tools](href="http://www.music.columbia.edu/PeRColate/)
@@ -19,6 +20,7 @@ RTC mix | Brad Garton | [RTC mix environment in Max](http://rtcmix.org/)
 slice~ | Nao Tokui | [buffer~ slicer](https://github.com/naotokui/MaxMSP_Objects/tree/master/slice%7E)
 –|–|–|
 **for Jitter:** | |
+Type / Name | Author | Use / Link
 cv.jit | Jean-Marc Pelletier | [port of OpenCV to Max](http://jmpelletier.com/cvjit/)
 X-ray Objects | Wesley Smith | [computer vision in Jitter](http://www.mat.ucsb.edu/~whsmith/xray.html)
 
