@@ -7,7 +7,7 @@ VBAP | Ville Pulkki | [vector-based amplitude panning](http://legacy.spa.aalto.f
 Wacom Object 1 | Jean Michel Coutourier | [wacom pen access](http://www.jmc.blueyeti.fr/downloads/wacom.sit)
 Wacom Object 2 | S2M team | [wacom pen access](http://metason.cnrs-mrs.fr/Resultats/MaxMSP/)
 –|–|–|
-**Recommended:** | |
+**Recommended Max tools:** | |
 shell | Jeremy Bernstein | [shell access](http://cycling74.com/toolbox/bernstein-shell/)
 Ejies | Emmanuel Jordan | [various useful tools for Max, ala IRCAM](http://www.e--j.com/index.php/download-ejies/)
 PeRColate | Dan Trueman / Luke DuBois | [generative MSP tools](http://www.music.columbia.edu/PeRColate/)
@@ -18,7 +18,7 @@ Max Toolbox | Nathaniel Léclaude | [tools to help you patch quicker](https://gi
 RTC mix | Brad Garton / Dave Topper | [realtime version of cmix environment](http://rtcmix.org/)
 slice~ | Nao Tokui | [buffer~ slicer](https://github.com/naotokui/MaxMSP_Objects/tree/master/slice%7E)
 –|–|–|
-**for Jitter:** | |
+**Jitter tools:** | |
 cv.jit | Jean-Marc Pelletier | [port of OpenCV to Max](http://jmpelletier.com/cvjit/)
 X-ray Objects | Wesley Smith | [computer vision in Jitter](http://www.mat.ucsb.edu/~whsmith/xray.html)
 
