@@ -4,7 +4,6 @@
 + <a href="http://web.media.mit.edu/~tristan/maxmsp.html">Jehan Objects (analyzer~, loudness~, pitch~ etc..)</a>
 + <a href="http://vud.org/max/">Puckette Objects (fiddle, bonk, centroid, paf)</a>
 + <a href="http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/">Pulkki's VBAP (vector panning tools)</a>
-+ <a href="https://github.com/naotokui/MaxMSP_Objects/tree/master/slice%7E">Nao Tokui's slice~</a>
 + <a href="http://www.jmc.blueyeti.fr/downloads/wacom.sit">Wacom Object (JMC)</a>
 + <a href="http://metason.cnrs-mrs.fr/Resultats/MaxMSP/">Wacom Object (S2M)</a>
 
@@ -18,6 +17,7 @@
 + <a href="http://disis.music.vt.edu/eric/LyonSoftware/MaxMSP/">Eric Lyon's Potpourri and FFTease</a>
 + <a href="https://github.com/natcl/maxtoolbox">Nathanaël Lécaudé's Max Toolbox</a>
 + <a href="http://rtcmix.org/">rtcmix</a>
++ <a href="https://github.com/naotokui/MaxMSP_Objects/tree/master/slice%7E">Nao Tokui's slice~</a>
 
 **searching for Max/MSP/Jitter objects:**
 
