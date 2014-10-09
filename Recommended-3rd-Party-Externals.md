@@ -14,7 +14,7 @@ Ejies | Emmanuel Jordan | [various useful tools for Max, ala IRCAM](http://www.e
 PeRColate | Brad Garton | [generative MSP tools](href="http://www.music.columbia.edu/PeRColate/)
 Jasch Objects | jasch | [math and useful utilities](http://www.jasch.ch/dl/)
 RTC lib | Karlheinz Essl | [real-time composition](http://www.essl.at/works/rtc.html)
-Potpourri / FFTease | Eric Lyon | [FFT](http://disis.music.vt.edu/eric/LyonSoftware/MaxMSP/)
+Potpourri / FFTease | Eric Lyon | [FFT, granular, generative](http://disis.music.vt.edu/eric/LyonSoftware/MaxMSP/)
 Max Toolbox | Nathaniel Léclaude | [tools to help you patch quicker](https://github.com/natcl/maxtoolbox)
 RTC mix | Brad Garton | [RTC mix environment in Max](http://rtcmix.org/)
 slice~ | Nao Tokui | [buffer~ slicer](https://github.com/naotokui/MaxMSP_Objects/tree/master/slice%7E)
