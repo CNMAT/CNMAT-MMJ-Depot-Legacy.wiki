@@ -22,6 +22,6 @@ slice~ | Nao Tokui | [buffer~ slicer](https://github.com/naotokui/MaxMSP_Objects
 cv.jit | Jean-Marc Pelletier | [port of OpenCV to Max](http://jmpelletier.com/cvjit/)
 X-ray Objects | Wesley Smith | [computer vision in Jitter](http://www.mat.ucsb.edu/~whsmith/xray.html)
 
-**Searching for Max/MSP/Jitter objects:**
+**Search for Max/MSP/Jitter objects:**
 
 + <a href="http://www.maxobjects.com"> Max Objects dot com</a>
