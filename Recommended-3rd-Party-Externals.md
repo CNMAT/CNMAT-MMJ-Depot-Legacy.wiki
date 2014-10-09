@@ -1,7 +1,7 @@
 Externals / Link | Author | Use / Link
 :---| --- | ---
 L-Objects | Peter Elsea | [List mangling](http://arts.ucsc.edu/ems/music/research/Lobjects.readme.html)
-analyzer~, loudness~, pitch~, and more | Tristan Jehan | [Analysis, Detection, Math ops](http://web.media.mit.edu/~tristan/maxmsp.html)
+MIT objects | Tristan Jehan | [Analysis, Detection, Math ops](http://web.media.mit.edu/~tristan/maxmsp.html)
 fiddle~, bonk~, centroid~, paf~ | Miller Puckette | [Analysis, Detection, Synthesis](http://vud.org/max/)
 VBAP | Ville Pulkki | [Vector-Based amplitude panning](http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/)
 Wacom Object 1 | Jean Michel Coutourier | [Wacom pen access](http://www.jmc.blueyeti.fr/downloads/wacom.sit)
