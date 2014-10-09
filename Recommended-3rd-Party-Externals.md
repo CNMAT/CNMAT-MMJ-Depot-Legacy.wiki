@@ -11,7 +11,7 @@ Wacom Object 2 | S2M team | [wacom pen access](http://metason.cnrs-mrs.fr/Result
 **Type / Name** | **Author** | **Use / Link**
 shell | Jeremy Bernstein | [shell access](http://cycling74.com/toolbox/bernstein-shell/)
 Ejies | Emmanuel Jordan | [various useful tools for Max, ala IRCAM](http://www.e--j.com/index.php/download-ejies/)
-PeRColate | Brad Garton | [generative MSP tools](href="http://www.music.columbia.edu/PeRColate/)
+PeRColate | Brad Garton | [generative MSP tools](href="http://www.music.columbia.edu/PeRColate/")
 Jasch Objects | jasch | [math and useful utilities](http://www.jasch.ch/dl/)
 RTC lib | Karlheinz Essl | [real-time composition](http://www.essl.at/works/rtc.html)
 Potpourri / FFTease | Eric Lyon | [FFT, granular, generative](http://disis.music.vt.edu/eric/LyonSoftware/MaxMSP/)
