@@ -1,8 +1,8 @@
-External name(s) | Author | Use / Link
+Type / Name | Author | Use / Link
 :---| --- | ---
 L-Objects | Peter Elsea | [list mangling](http://arts.ucsc.edu/ems/music/research/Lobjects.readme.html)
 MIT objects | Tristan Jehan | [analysis, detection, math ops](http://web.media.mit.edu/~tristan/maxmsp.html)
-Core analysis objects | Miller Puckette | [analysis, detection, synthesis](http://vud.org/max/)
+MSP analysis / synthesis | Miller Puckette | [analysis, detection, synthesis](http://vud.org/max/)
 VBAP | Ville Pulkki | [vector-based amplitude panning](http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/)
 Wacom Object 1 | Jean Michel Coutourier | [wacom pen access](http://www.jmc.blueyeti.fr/downloads/wacom.sit)
 Wacom Object 2 | S2M team | [wacom pen access](http://metason.cnrs-mrs.fr/Resultats/MaxMSP/)
