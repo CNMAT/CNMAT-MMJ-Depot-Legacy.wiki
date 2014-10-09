@@ -1,29 +1,28 @@
-**Some of the CNMAT Depot  may rely on the following third party objects:**
+Externals / Link | Author | Use / Link
+:---| --- | ---
+L-Objects | Peter Elsea | [List mangling](http://arts.ucsc.edu/ems/music/research/Lobjects.readme.html)
+analyzer~, loudness~, pitch~, and more | Tristan Jehan | [Analysis, Detection, Math ops](http://web.media.mit.edu/~tristan/maxmsp.html)
+fiddle~, bonk~, centroid~, paf~ | Miller Puckette | [Analysis, Detection, Synthesis](http://vud.org/max/)
+VBAP | Ville Pulkki | [Vector-Based amplitude panning](http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/)
+Wacom Object 1 | Jean Michel Coutourier | [Wacom pen access](http://www.jmc.blueyeti.fr/downloads/wacom.sit)
+Wacom Object 2 | S2M team | [Wacom pen access](http://metason.cnrs-mrs.fr/Resultats/MaxMSP/)
+–|–|–|
+**Also recommended, but not required, are:** | |
+shell | Jeremy Bernstein | [shell access](http://cycling74.com/toolbox/bernstein-shell/)
+Ejies | Emmanuel Jordan | [ej](http://www.e--j.com/index.php/download-ejies/)
+PeRColate | Brad Garton | [Generative MSP tools](href="http://www.music.columbia.edu/PeRColate/)
+Jasch Objects | Jasch | [math and useful utilities](http://www.jasch.ch/dl/)
+RTC lib | Karlheinz Essl | [Real-time Composition](http://www.essl.at/works/rtc.html)
+Potpourri / FFTease | Eric Lyon | [FFT](http://disis.music.vt.edu/eric/LyonSoftware/MaxMSP/)
+Max Toolbox | Nathaniel Léclaude | [Tools to help you patch quicker](https://github.com/natcl/maxtoolbox)
+RTC mix | Brad Garton | [RTC mix environment in Max](http://rtcmix.org/)
+slice~ | Nao Tokui | [buffer~ slicer](https://github.com/naotokui/MaxMSP_Objects/tree/master/slice%7E)
+–|–|–|
+**for Jitter:** | |
+cv.jit | Jean-Marc Pelletier | [Port of Open CV to Max](http://jmpelletier.com/cvjit/)
+X-ray Objects | Wesley Smith | [Computer Vision in Jitter](http://www.mat.ucsb.edu/~whsmith/xray.html)
 
-+ <a href="http://arts.ucsc.edu/ems/music/research/Lobjects.readme.html">Peter Elsea LObjects</a>
-+ <a href="http://web.media.mit.edu/~tristan/maxmsp.html">Jehan Objects (analyzer~, loudness~, pitch~ etc..)</a>
-+ <a href="http://vud.org/max/">Puckette Objects (fiddle, bonk, centroid, paf)</a>
-+ <a href="http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/">Pulkki's VBAP (vector panning tools)</a>
-+ <a href="http://www.jmc.blueyeti.fr/downloads/wacom.sit">Wacom Object (JMC)</a>
-+ <a href="http://metason.cnrs-mrs.fr/Resultats/MaxMSP/">Wacom Object (S2M)</a>
+**Searching for Max/MSP/Jitter objects:**
 
-**Also recommended, but not required, are:**
++ <a href="http://www.maxobjects.com"> Max Objects dot com</a>
 
-+ <a href="http://cycling74.com/toolbox/bernstein-shell/">shell (Mac only)</a>
-+ <a href="http://www.e--j.com/index.php/download-ejies/">Emmanual Jordan's Ejies</a>
-+ <a href="http://www.music.columbia.edu/PeRColate/">PeRColate Collection</a>
-+ <a href="http://www.jasch.ch/dl/">Jasch Objects</a>  
-+ <a href="http://www.essl.at/works/rtc.html">Karlheinz Essl's Real Time Composition Library (RTC-lib)</a>
-+ <a href="http://disis.music.vt.edu/eric/LyonSoftware/MaxMSP/">Eric Lyon's Potpourri and FFTease</a>
-+ <a href="https://github.com/natcl/maxtoolbox">Nathanaël Lécaudé's Max Toolbox</a>
-+ <a href="http://rtcmix.org/">rtcmix</a>
-+ <a href="https://github.com/naotokui/MaxMSP_Objects/tree/master/slice%7E">Nao Tokui's slice~</a>
-
-**searching for Max/MSP/Jitter objects:**
-
-+ <a href="http://www.maxobjects.com"> global search engine for Max/MSP/Jitter objects etc.. </a>
-
-**for Jitter:**
-
-+ <a href="http://www.iamas.ac.jp/~jovan02/cv/">cv.jit</a>
-+ <a href="http://www.mat.ucsb.edu/~whsmith/xray.html">xray.jit</a>
