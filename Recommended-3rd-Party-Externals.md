@@ -1,4 +1,4 @@
-Externals / Link | Author | Use / Link
+External name(s) | Author | Use / Link
 :---| --- | ---
 L-Objects | Peter Elsea | [List mangling](http://arts.ucsc.edu/ems/music/research/Lobjects.readme.html)
 MIT objects | Tristan Jehan | [Analysis, Detection, Math ops](http://web.media.mit.edu/~tristan/maxmsp.html)
