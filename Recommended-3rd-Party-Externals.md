@@ -7,7 +7,7 @@ VBAP | Ville Pulkki | [Vector-Based amplitude panning](http://legacy.spa.aalto.f
 Wacom Object 1 | Jean Michel Coutourier | [Wacom pen access](http://www.jmc.blueyeti.fr/downloads/wacom.sit)
 Wacom Object 2 | S2M team | [Wacom pen access](http://metason.cnrs-mrs.fr/Resultats/MaxMSP/)
 –|–|–|
-**Also recommended, but not required, are:** | |
+**Recommended:** | |
 shell | Jeremy Bernstein | [shell access](http://cycling74.com/toolbox/bernstein-shell/)
 Ejies | Emmanuel Jordan | [ej](http://www.e--j.com/index.php/download-ejies/)
 PeRColate | Brad Garton | [Generative MSP tools](href="http://www.music.columbia.edu/PeRColate/)
