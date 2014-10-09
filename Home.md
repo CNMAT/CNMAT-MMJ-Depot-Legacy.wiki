@@ -17,6 +17,4 @@ Another important consideration is avoiding duplication.  Whenever there are two
 
 Finally, we are recommending that patches accept control parameters in the form of OSC-style Max messages.  This is especially relevant in Modules -- groovewrap is a good example.
 
-Banner:
-
-Badge:
+Please find more details on including your patch into our system [here](https://github.com/CNMAT/CNMAT-MMJ-Depot/wiki/Authorship).
