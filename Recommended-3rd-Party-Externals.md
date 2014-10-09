@@ -2,7 +2,7 @@ Externals / Link | Author | Use / Link
 :---| --- | ---
 L-Objects | Peter Elsea | [List mangling](http://arts.ucsc.edu/ems/music/research/Lobjects.readme.html)
 MIT objects | Tristan Jehan | [Analysis, Detection, Math ops](http://web.media.mit.edu/~tristan/maxmsp.html)
-fiddle~, bonk~, centroid~, paf~ | Miller Puckette | [Analysis, Detection, Synthesis](http://vud.org/max/)
+Core analysis objects | Miller Puckette | [Analysis, Detection, Synthesis](http://vud.org/max/)
 VBAP | Ville Pulkki | [Vector-Based amplitude panning](http://legacy.spa.aalto.fi/software/vbap/MAX_MSP/)
 Wacom Object 1 | Jean Michel Coutourier | [Wacom pen access](http://www.jmc.blueyeti.fr/downloads/wacom.sit)
 Wacom Object 2 | S2M team | [Wacom pen access](http://metason.cnrs-mrs.fr/Resultats/MaxMSP/)
