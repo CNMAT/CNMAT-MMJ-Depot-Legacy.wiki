@@ -16,7 +16,7 @@ Protocol for including authorship
 
 There are two required patches for including your information in a help patch and consequentially, getting it to show up in the overview file. 
 
-– **banner.maxpat**:  Thi	s is a license and disclaimer patch, which can be found [here](https://github.com/CNMAT/CNMAT-MMJ-Depot/blob/master/patchers/depot_support/banner.maxhelp)
+– **banner.maxpat**:  This is a license and disclaimer patch, which can be found [here](https://github.com/CNMAT/CNMAT-MMJ-Depot/blob/master/patchers/depot_support/banner.maxhelp)
 
 – **badge.maxpat**: This is a title and description patch, which can be found [here](https://github.com/CNMAT/CNMAT-MMJ-Depot/blob/master/patchers/depot_support/badge.maxhelp).
 
