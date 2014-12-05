@@ -15,6 +15,6 @@ Note on Duplication:
 
 Another important consideration is avoiding duplication.  Whenever there are two copies of a piece of software, inevitably one ends up changing (like when a bug is fixed), and then the other copy doesn't get updated, so they go out of synch.  (This is called "version skew" and it drives people like Matt and Michael crazy.)  So never have two copies of the same patch in two different places in the Depot; instead move that useful patch into a module or the baseline.  And before you add something new to the Depot, see if you can find something already there that does the same job.
 
-Finally, we are recommending that patches accept control parameters in the form of OSC-style Max messages.  This is especially relevant in Modules -- groovewrap is a good example.
+Finally, we are recommending that patches accept and output control parameters in the form of OSC-bundles.  This is especially relevant in 'Patchers'.
 
 Please find more details on including your patch into our system [here](https://github.com/CNMAT/CNMAT-MMJ-Depot/wiki/Authorship).
