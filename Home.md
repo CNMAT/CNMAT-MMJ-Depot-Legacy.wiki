@@ -1,7 +1,7 @@
 MMJ Depot Contribution Guidelines
 ===
 
-If you would like to contribute a MAX/MSP/Jitter/GEN~ patch for eventual inclusion in the MMJ-Depot 2, simply mail your patch/abstraction or application along with a help file to <admin@cnmat.berkeley.edu>.  The patch will be reviewed and aligned for the Depot by someone at CNMAT (eventually, and be patient), and you will be credited as the author.  Note that the patch will then fall under the license of the University of California.  This license has no serious implication for a contributor and simply indemnifies the University of California from liability for any use.  
+If you would like to contribute a MAX/MSP/Jitter/GEN~ patch for eventual inclusion in the MMJ-Depot 2, simply mail your patch/abstraction or application along with a help file to <admin@cnmat.berkeley.edu>.  The patch will be reviewed and aligned for the Depot by someone at CNMAT (eventually, and be patient), and you will be credited as the author.  Note that the patch will then fall under the license of the University of California (see authorship https://github.com/CNMAT/CNMAT-MMJ-Depot/wiki/Authorship).  This license has no serious implication for a contributor and simply indemnifies the University of California from liability for any use.  
 
 ++++
 
